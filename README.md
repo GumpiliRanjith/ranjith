@@ -132,7 +132,7 @@
 | [🐳 Docker to Kubernetes](#) | Complete containerization journey |
 | [⚙️ DevOps Generator](#) | DevOps project scaffolding |
 | [☁️ AWS Infra Generator](#) | AWS infra templates & configs |
-| [☁️ AWS Infra Generator](#) | AWS infra templates & configs |
+| [☁️ AWS real project](#) | AWS infra templates & configs |
 | [🐳 Docker to Kubernetes](#) | Complete containerization journey |
 
 
