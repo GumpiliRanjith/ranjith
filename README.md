@@ -126,7 +126,7 @@
 
 | Resource | Description |
 |----------|-------------|
-| [📚 Docs Portal](#) | 900+ curated learning materials |
+| [📚 Docs Portal hub](#) | 900+ curated learning materials |
 | [💻 Projects Hub](#) | Real-world hands-on projects |
 | [🎓 K8s Learning](#) | Kubernetes from scratch → CKA |
 | [🐳 Docker to Kubernetes](#) | Complete containerization journey |
