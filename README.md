@@ -128,7 +128,7 @@
 |----------|-------------|
 | [📚 Docs Portal hub](#) | 900+ curated learning materials |
 | [💻 Projects Hub](#) | Real-world hands-on projects |
-| [🎓 K8s Learning](#) | Kubernetes from scratch → CKA |
+| [🎓 K8s Learning basic->advance](#) | Kubernetes from scratch → CKA |
 | [🐳 Docker to Kubernetes](#) | Complete containerization journey |
 | [⚙️ DevOps Generator](#) | DevOps project scaffolding |
 | [☁️ AWS Infra Generator](#) | AWS infra templates & configs |
