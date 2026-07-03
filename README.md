@@ -132,7 +132,6 @@
 | [🐳 Docker to Kubernetes](#) | Complete containerization journey |
 | [⚙️ DevOps Generator](#) | DevOps project scaffolding |
 | [☁️ AWS Infra Generator](#) | AWS infra templates & configs |
-| [📊 Monitoring in a Box](#) | Prometheus · Grafana · Loki |
 
 ---
 
