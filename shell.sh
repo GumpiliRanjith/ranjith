@@ -1,5 +1,5 @@
 #!/bin/bash
 
 git add .
-git commit -m "update all new"
+git commit -m "update"
 git push origin main
